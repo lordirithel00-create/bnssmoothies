@@ -1,0 +1,175 @@
+export const products = [
+  {
+    id: 1,
+    name: 'Mango Smoothies',
+    fruit: 'Mangga',
+    color: 'from-yellow-300 to-orange-400',
+    bgColor: 'bg-gradient-to-br from-yellow-50 to-orange-50',
+    textColor: 'text-orange-600',
+    borderColor: 'border-orange-200',
+    glowColor: 'shadow-orange-200/50',
+    emoji: '🥭',
+    description: 'Manis, segar, tropis, cocok untuk suasana cerah.',
+    composition: 'Mangga segar, susu, madu, es',
+    volume: '400ml',
+  },
+  {
+    id: 2,
+    name: 'Avocado Smoothies',
+    fruit: 'Alpukat',
+    color: 'from-green-300 to-emerald-500',
+    bgColor: 'bg-gradient-to-br from-green-50 to-emerald-50',
+    textColor: 'text-green-600',
+    borderColor: 'border-green-200',
+    glowColor: 'shadow-green-200/50',
+    emoji: '🥑',
+    description: 'Lembut, creamy, mengenyangkan, dan sehat.',
+    composition: 'Alpukat segar, susu, gula aren, es',
+    volume: '400ml',
+  },
+  {
+    id: 3,
+    name: 'Strawberry Smoothies',
+    fruit: 'Strawberry',
+    color: 'from-pink-300 to-rose-500',
+    bgColor: 'bg-gradient-to-br from-pink-50 to-rose-50',
+    textColor: 'text-pink-600',
+    borderColor: 'border-pink-200',
+    glowColor: 'shadow-pink-200/50',
+    emoji: '🍓',
+    description: 'Segar, asam manis, ceria, dan penuh energi.',
+    composition: 'Strawberry segar, yogurt, madu, es',
+    volume: '400ml',
+  },
+  {
+    id: 4,
+    name: 'Durian Smoothies',
+    fruit: 'Durian',
+    color: 'from-yellow-200 to-lime-400',
+    bgColor: 'bg-gradient-to-br from-yellow-50 to-lime-50',
+    textColor: 'text-lime-600',
+    borderColor: 'border-lime-200',
+    glowColor: 'shadow-lime-200/50',
+    emoji: '🍈',
+    description: 'Khas, creamy, bold, dan menggugah selera.',
+    composition: 'Durian pilihan, susu, gula, es',
+    volume: '400ml',
+  },
+];
+
+export const brandIdentityTabs = [
+  {
+    id: 'logo',
+    label: 'Logo',
+    icon: 'Palette',
+    content: 'Logo dirancang agar sederhana, mudah dikenali, dan mampu merepresentasikan karakter smoothies yang segar dan sehat.',
+  },
+  {
+    id: 'color',
+    label: 'Color Palette',
+    icon: 'Droplets',
+    content: 'Gunakan warna cerah yang terinspirasi dari buah asli, seperti kuning mangga, hijau alpukat, pink strawberry, dan kuning durian.',
+    colors: ['#F59E0B', '#10B981', '#EC4899', '#84CC16', '#F97316', '#06B6D4'],
+  },
+  {
+    id: 'typography',
+    label: 'Typography',
+    icon: 'Type',
+    content: 'Gunakan font modern, rounded, bersih, dan mudah dibaca agar cocok untuk target semua kalangan.',
+  },
+  {
+    id: 'illustration',
+    label: 'Illustration',
+    icon: 'Image',
+    content: 'Gunakan ilustrasi buah sebagai elemen visual utama untuk memperkuat rasa, kesegaran, dan daya tarik kemasan.',
+  },
+  {
+    id: 'layout',
+    label: 'Layout',
+    icon: 'LayoutGrid',
+    content: 'Layout kemasan dibuat rapi, informatif, dan mudah dipahami dengan penekanan pada logo, varian rasa, dan komposisi produk.',
+  },
+  {
+    id: 'personality',
+    label: 'Brand Personality',
+    icon: 'Heart',
+    content: 'Fresh, healthy, cheerful, friendly, local, modern, colorful.',
+    traits: ['Fresh', 'Healthy', 'Cheerful', 'Friendly', 'Local', 'Modern', 'Colorful'],
+  },
+];
+
+export const promoMedia = [
+  { name: 'Brand Guidelines', icon: 'BookOpen', desc: 'Panduan visual lengkap untuk konsistensi brand' },
+  { name: 'Brosur', icon: 'FileText', desc: 'Media cetak informatif untuk promosi langsung' },
+  { name: 'Banner', icon: 'Flag', desc: 'Banner digital dan cetak untuk berbagai platform' },
+  { name: 'Stiker', icon: 'Sticker', desc: 'Stiker brand untuk kemasan dan merchandise' },
+  { name: 'X-Banner', icon: 'Presentation', desc: 'Standing banner untuk booth dan event' },
+  { name: 'Poster', icon: 'Image', desc: 'Poster promosi untuk media indoor dan outdoor' },
+  { name: 'Totebag', icon: 'ShoppingBag', desc: 'Tas belanja dengan branding BNS Smoothies' },
+  { name: 'Baju', icon: 'Shirt', desc: 'Seragam karyawan dengan identitas brand' },
+  { name: 'Gantungan Kunci', icon: 'Key', desc: 'Merchandise kecil untuk pelanggan setia' },
+  { name: 'Topi', icon: 'Crown', desc: 'Topi branded untuk karyawan dan merchandise' },
+];
+
+export const designThinkingSteps = [
+  {
+    id: 1,
+    title: 'Empathize',
+    description: 'Observasi dan wawancara dilakukan untuk memahami kebutuhan pemilik usaha dan calon konsumen.',
+    icon: 'Heart',
+    color: 'from-pink-400 to-rose-500',
+  },
+  {
+    id: 2,
+    title: 'Define',
+    description: 'Masalah utama dirumuskan, yaitu lemahnya identitas visual dan kurang menariknya kemasan.',
+    icon: 'Target',
+    color: 'from-orange-400 to-amber-500',
+  },
+  {
+    id: 3,
+    title: 'Ideate',
+    description: 'Proses brainstorming, mind mapping, dan sketsa visual dilakukan untuk menemukan konsep terbaik.',
+    icon: 'Lightbulb',
+    color: 'from-yellow-400 to-lime-500',
+  },
+  {
+    id: 4,
+    title: 'Prototype',
+    description: 'Konsep logo dan kemasan diwujudkan menjadi desain low fidelity hingga high fidelity.',
+    icon: 'Layers',
+    color: 'from-green-400 to-emerald-500',
+  },
+  {
+    id: 5,
+    title: 'Test & Evaluation',
+    description: 'Desain diuji kepada calon konsumen untuk mendapatkan respons, kritik, dan penyempurnaan.',
+    icon: 'CheckCircle',
+    color: 'from-blue-400 to-cyan-500',
+  },
+];
+
+export const targetAudience = [
+  { label: 'Anak-anak', emoji: '👧', desc: 'Rasa buah yang disukai anak-anak' },
+  { label: 'Remaja', emoji: '🧑', desc: 'Tampilan modern dan instagramable' },
+  { label: 'Dewasa', emoji: '👨', desc: 'Pilihan sehat untuk gaya hidup aktif' },
+  { label: 'Keluarga', emoji: '👨‍👩‍👧‍👦', desc: 'Minuman keluarga yang menyegarkan' },
+  { label: 'Lansia', emoji: '👴', desc: 'Nutrisi buah yang mudah dikonsumsi' },
+];
+
+export const beforeAfter = {
+  before: [
+    'Kemasan masih berupa cup plastik standar',
+    'Belum memiliki label visual yang kuat',
+    'Identitas merek belum konsisten',
+    'Produk sulit dibedakan dari kompetitor',
+    'Tampilan kurang profesional',
+  ],
+  after: [
+    'Logo lebih mudah dikenali',
+    'Warna brand lebih segar',
+    'Kemasan lebih menarik',
+    'Ilustrasi buah lebih komunikatif',
+    'Produk terlihat lebih modern dan siap bersaing',
+  ],
+};
