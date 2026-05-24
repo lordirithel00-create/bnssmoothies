@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Cup body -->
+  <path d="M18 22L22 56C22 58.2 24 60 26.2 60H37.8C40 60 42 58.2 42 56L46 22H18Z" fill="url(#cupGradient)" />
+  <!-- Cup rim -->
+  <rect x="16" y="18" width="32" height="6" rx="3" fill="url(#rimGradient)" />
+  <!-- Straw -->
+  <rect x="34" y="4" width="3" height="24" rx="1.5" fill="#10B981" transform="rotate(8 35.5 16)" />
+  <!-- Fruit slice decoration -->
+  <circle cx="32" cy="38" r="8" fill="rgba(255,255,255,0.3)" />
+  <path d="M28 38C28 35.8 29.8 34 32 34C34.2 34 36 35.8 36 38" fill="rgba(255,255,255,0.5)" />
+  <!-- Leaf on top -->
+  <path d="M38 8C38 8 42 4 44 6C46 8 42 12 42 12C42 12 38 10 38 8Z" fill="#10B981" />
+  <defs>
+    <linearGradient id="cupGradient" x1="18" y1="22" x2="46" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="rimGradient" x1="16" y1="18" x2="48" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
+</svg>

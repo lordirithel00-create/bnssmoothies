@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect } from 'react';
+import { Citrus, Leaf, Cherry, Apple } from 'lucide-react';
 
 export default function Preloader({ onComplete }) {
   const [isVisible, setIsVisible] = useState(true);
@@ -20,34 +21,34 @@ export default function Preloader({ onComplete }) {
           exit={{ opacity: 0, scale: 1.1 }}
           transition={{ duration: 0.6, ease: 'easeInOut' }}
         >
-          {/* Floating fruits background */}
+          {/* Floating fruit icons background */}
           <motion.div
-            className="absolute top-10 left-10 text-6xl"
+            className="absolute top-10 left-10"
             animate={{ y: [-10, 10, -10], rotate: [0, 10, 0] }}
             transition={{ duration: 3, repeat: Infinity }}
           >
-            🥭
+            <Citrus className="w-12 h-12 text-orange-300" />
           </motion.div>
           <motion.div
-            className="absolute top-20 right-20 text-5xl"
+            className="absolute top-20 right-20"
             animate={{ y: [10, -10, 10], rotate: [0, -10, 0] }}
             transition={{ duration: 2.5, repeat: Infinity, delay: 0.3 }}
           >
-            🍓
+            <Cherry className="w-10 h-10 text-pink-300" />
           </motion.div>
           <motion.div
-            className="absolute bottom-20 left-20 text-5xl"
+            className="absolute bottom-20 left-20"
             animate={{ y: [-15, 15, -15], rotate: [0, 15, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, delay: 0.6 }}
           >
-            🥑
+            <Leaf className="w-10 h-10 text-green-300" />
           </motion.div>
           <motion.div
-            className="absolute bottom-10 right-10 text-6xl"
+            className="absolute bottom-10 right-10"
             animate={{ y: [10, -10, 10], rotate: [0, -5, 0] }}
             transition={{ duration: 2.8, repeat: Infinity, delay: 0.9 }}
           >
-            🍈
+            <Apple className="w-12 h-12 text-lime-300" />
           </motion.div>
 
           {/* Center content */}
@@ -58,9 +59,11 @@ export default function Preloader({ onComplete }) {
               transition={{ duration: 0.5, ease: 'backOut' }}
               className="mb-4"
             >
-              <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-orange-400 via-pink-400 to-green-400 flex items-center justify-center shadow-xl">
-                <span className="text-4xl">🍹</span>
-              </div>
+              <img
+                src="/icon.svg"
+                alt="BNS Smoothies"
+                className="w-24 h-24 mx-auto drop-shadow-xl"
+              />
             </motion.div>
 
             <motion.h1
@@ -78,7 +81,7 @@ export default function Preloader({ onComplete }) {
               transition={{ delay: 0.8, duration: 0.5 }}
               className="mt-3 text-lg text-gray-500 font-medium"
             >
-              Fresh Fruit Identity
+              Fresh Fruit Smoothies
             </motion.p>
 
             {/* Loading bar */}

@@ -1,6 +1,6 @@
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
+import { Heart, Leaf, Sparkles } from 'lucide-react';
 
 export default function AboutSection() {
   const ref = useRef(null);
@@ -20,11 +20,11 @@ export default function AboutSection() {
           className="text-center mb-16"
         >
           <span className="inline-block px-4 py-1.5 bg-green-100 text-green-700 text-sm font-semibold rounded-full mb-4">
-            Tentang Brand
+            Tentang Kami
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-gray-800">
-            Brand Lokal dengan Identitas Visual
-            <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> yang Lebih Segar</span>
+            Smoothies Buah Asli dari
+            <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Kotabumi Tangerang</span>
           </h2>
         </motion.div>
 
@@ -36,11 +36,27 @@ export default function AboutSection() {
             transition={{ duration: 0.7, delay: 0.2 }}
           >
             <p className="text-gray-600 leading-relaxed text-lg">
-              BNS Smoothies merupakan brand smoothies lokal dari Kotabumi Tangerang yang menghadirkan minuman buah asli untuk semua kalangan. Perancangan brand identity dilakukan untuk membangun citra yang lebih profesional, mudah dikenali, dan memiliki daya tarik visual yang kuat.
+              BNS Smoothies menghadirkan minuman buah asli yang segar dan sehat untuk semua kalangan di Kotabumi Tangerang. Dibuat dari buah-buahan pilihan berkualitas, setiap gelas smoothies kami menawarkan kesegaran alami tanpa bahan pengawet.
             </p>
             <p className="mt-4 text-gray-600 leading-relaxed text-lg">
-              Melalui penelitian berbasis Design Thinking, BNS Smoothies bertransformasi dari produk dengan kemasan sederhana menjadi brand yang siap bersaing di pasar modern.
+              Dengan 4 varian rasa favorit, BNS Smoothies hadir sebagai pilihan minuman sehat yang lezat untuk menemani aktivitas harianmu.
             </p>
+
+            {/* Quick highlights */}
+            <div className="mt-8 grid grid-cols-3 gap-4">
+              <div className="text-center p-4 bg-orange-50 rounded-2xl">
+                <Sparkles className="w-6 h-6 text-orange-500 mx-auto mb-2" />
+                <p className="text-sm font-semibold text-gray-700">100% Buah Asli</p>
+              </div>
+              <div className="text-center p-4 bg-green-50 rounded-2xl">
+                <Leaf className="w-6 h-6 text-green-500 mx-auto mb-2" />
+                <p className="text-sm font-semibold text-gray-700">Tanpa Pengawet</p>
+              </div>
+              <div className="text-center p-4 bg-pink-50 rounded-2xl">
+                <Heart className="w-6 h-6 text-pink-500 mx-auto mb-2" />
+                <p className="text-sm font-semibold text-gray-700">Fresh Daily</p>
+              </div>
+            </div>
           </motion.div>
 
           {/* Right: BNS meaning card */}
@@ -51,7 +67,7 @@ export default function AboutSection() {
             className="relative"
           >
             <div className="bg-gradient-to-br from-orange-50 to-pink-50 rounded-3xl p-8 border border-orange-100 shadow-xl shadow-orange-100/20">
-              <h3 className="text-xl font-bold text-gray-800 mb-6">Arti Nama "BNS"</h3>
+              <h3 className="text-xl font-bold text-gray-800 mb-6">Arti Nama BNS</h3>
               <div className="space-y-4">
                 <div className="flex items-center gap-4 group">
                   <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-orange-400 to-orange-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-orange-200/50 group-hover:scale-110 transition-transform">
