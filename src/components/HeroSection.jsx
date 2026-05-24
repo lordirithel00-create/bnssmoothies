@@ -1,6 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, Citrus, Leaf, Cherry, Apple } from 'lucide-react';
 
 export default function HeroSection() {
   const ref = useRef(null);
@@ -26,38 +26,38 @@ export default function HeroSection() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-gradient-to-br from-green-100/30 to-lime-100/30 rounded-full blur-3xl animate-blob" style={{ animationDelay: '4s' }} />
       </div>
 
-      {/* Floating fruit elements */}
+      {/* Floating fruit icon elements */}
       <motion.div
-        className="absolute top-24 left-[10%] text-6xl md:text-7xl opacity-80"
+        className="absolute top-24 left-[10%] opacity-60"
         style={{ y: useTransform(scrollYProgress, [0, 1], [0, -80]) }}
         animate={{ y: [-10, 10, -10], rotate: [0, 5, 0] }}
         transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
       >
-        🥭
+        <Citrus className="w-14 h-14 md:w-18 md:h-18 text-orange-400" />
       </motion.div>
       <motion.div
-        className="absolute top-32 right-[10%] text-5xl md:text-6xl opacity-80"
+        className="absolute top-32 right-[10%] opacity-60"
         style={{ y: useTransform(scrollYProgress, [0, 1], [0, -60]) }}
         animate={{ y: [10, -10, 10], rotate: [0, -8, 0] }}
         transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
       >
-        🍓
+        <Cherry className="w-12 h-12 md:w-16 md:h-16 text-pink-400" />
       </motion.div>
       <motion.div
-        className="absolute bottom-32 left-[15%] text-5xl md:text-6xl opacity-80"
+        className="absolute bottom-32 left-[15%] opacity-60"
         style={{ y: useTransform(scrollYProgress, [0, 1], [0, -100]) }}
         animate={{ y: [-15, 15, -15], rotate: [0, 10, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
       >
-        🥑
+        <Leaf className="w-12 h-12 md:w-16 md:h-16 text-green-400" />
       </motion.div>
       <motion.div
-        className="absolute bottom-24 right-[15%] text-5xl md:text-6xl opacity-80"
+        className="absolute bottom-24 right-[15%] opacity-60"
         style={{ y: useTransform(scrollYProgress, [0, 1], [0, -70]) }}
         animate={{ y: [12, -12, 12], rotate: [0, -6, 0] }}
         transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut', delay: 1.5 }}
       >
-        🍈
+        <Apple className="w-12 h-12 md:w-16 md:h-16 text-lime-400" />
       </motion.div>
 
       {/* Main content */}
@@ -123,18 +123,18 @@ export default function HeroSection() {
             }}
             className="group relative px-8 py-4 bg-gradient-to-r from-orange-400 to-pink-500 text-white font-bold rounded-full shadow-lg shadow-orange-200/50 hover:shadow-xl hover:shadow-orange-300/50 transition-all duration-300 hover:scale-105"
           >
-            <span className="relative z-10">Lihat Varian Rasa</span>
+            <span className="relative z-10">Lihat Menu</span>
             <div className="absolute inset-0 rounded-full bg-gradient-to-r from-orange-500 to-pink-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </a>
           <a
-            href="#brand-identity"
+            href="#order"
             onClick={(e) => {
               e.preventDefault();
-              document.querySelector('#brand-identity')?.scrollIntoView({ behavior: 'smooth' });
+              document.querySelector('#order')?.scrollIntoView({ behavior: 'smooth' });
             }}
             className="px-8 py-4 border-2 border-orange-300 text-orange-600 font-bold rounded-full hover:bg-orange-50 transition-all duration-300 hover:scale-105 hover:border-orange-400"
           >
-            Eksplor Brand Identity
+            Pesan Sekarang
           </a>
         </motion.div>
       </motion.div>

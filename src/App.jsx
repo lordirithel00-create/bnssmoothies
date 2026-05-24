@@ -4,14 +4,11 @@ import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection';
-import ProblemSolution from './components/ProblemSolution';
 import ProductVariants from './components/ProductVariants';
-import BrandIdentity from './components/BrandIdentity';
 import PackagingShowcase from './components/PackagingShowcase';
-import PromoMedia from './components/PromoMedia';
-import DesignThinking from './components/DesignThinking';
 import AudienceSection from './components/AudienceSection';
 import CTASection from './components/CTASection';
+import OrderForm from './components/OrderForm';
 import Footer from './components/Footer';
 
 function App() {
@@ -32,14 +29,11 @@ function App() {
           <main>
             <HeroSection />
             <AboutSection />
-            <ProblemSolution />
             <ProductVariants />
-            <BrandIdentity />
             <PackagingShowcase />
-            <PromoMedia />
-            <DesignThinking />
             <AudienceSection />
             <CTASection />
+            <OrderForm />
           </main>
           <Footer />
         </>

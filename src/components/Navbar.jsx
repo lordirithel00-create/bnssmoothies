@@ -5,12 +5,10 @@ import { Menu, X } from 'lucide-react';
 const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'Tentang', href: '#about' },
-  { label: 'Varian', href: '#variants' },
-  { label: 'Brand Identity', href: '#brand-identity' },
-  { label: 'Kemasan', href: '#packaging' },
-  { label: 'Media Promosi', href: '#promo' },
-  { label: 'Proses', href: '#process' },
-  { label: 'Kontak', href: '#contact' },
+  { label: 'Menu', href: '#variants' },
+  { label: 'Produk', href: '#packaging' },
+  { label: 'Keunggulan', href: '#advantages' },
+  { label: 'Pesan', href: '#order' },
 ];
 
 export default function Navbar() {
@@ -49,9 +47,11 @@ export default function Navbar() {
             onClick={(e) => handleNavClick(e, '#home')}
             className="flex items-center gap-2 group"
           >
-            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-orange-400 to-pink-500 flex items-center justify-center shadow-md group-hover:shadow-lg transition-shadow">
-              <span className="text-xl">🍹</span>
-            </div>
+            <img
+              src="/icon.svg"
+              alt="BNS Smoothies"
+              className="w-10 h-10 group-hover:scale-110 transition-transform"
+            />
             <span className="font-black text-xl bg-gradient-to-r from-orange-500 to-pink-500 bg-clip-text text-transparent">
               BNS
             </span>

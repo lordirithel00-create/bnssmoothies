@@ -1,5 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
+import { Citrus, Cherry } from 'lucide-react';
 
 export default function CTASection() {
   const ref = useRef(null);
@@ -16,20 +17,20 @@ export default function CTASection() {
       </div>
 
       <div ref={ref} className="max-w-4xl mx-auto relative text-center">
-        {/* Floating emojis */}
+        {/* Floating icons */}
         <motion.div
-          className="absolute -top-8 left-10 text-4xl opacity-60"
+          className="absolute -top-8 left-10 opacity-40"
           animate={{ y: [-5, 5, -5], rotate: [0, 5, 0] }}
           transition={{ duration: 4, repeat: Infinity }}
         >
-          🥭
+          <Citrus className="w-10 h-10 text-orange-400" />
         </motion.div>
         <motion.div
-          className="absolute -top-4 right-10 text-3xl opacity-60"
+          className="absolute -top-4 right-10 opacity-40"
           animate={{ y: [5, -5, 5], rotate: [0, -5, 0] }}
           transition={{ duration: 3.5, repeat: Infinity, delay: 0.5 }}
         >
-          🍓
+          <Cherry className="w-8 h-8 text-pink-400" />
         </motion.div>
 
         <motion.div
@@ -38,9 +39,9 @@ export default function CTASection() {
           transition={{ duration: 0.7 }}
         >
           <h2 className="text-3xl md:text-5xl font-black text-gray-800 leading-tight">
-            BNS Smoothies, Brand Lokal dengan Visual yang{' '}
+            Rasakan Kesegaran{' '}
             <span className="bg-gradient-to-r from-orange-500 via-pink-500 to-green-500 bg-clip-text text-transparent">
-              Lebih Segar
+              BNS Smoothies
             </span>
           </h2>
         </motion.div>
@@ -51,7 +52,7 @@ export default function CTASection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed"
         >
-          Perpaduan rasa buah asli, identitas visual yang kuat, dan kemasan yang menarik untuk meningkatkan daya tarik jual di Kotabumi Tangerang.
+          Smoothies buah asli dengan rasa yang segar dan menyehatkan. Pesan sekarang dan nikmati kelezatan buah pilihan langsung dari Kotabumi Tangerang.
         </motion.p>
 
         <motion.div
@@ -61,25 +62,25 @@ export default function CTASection() {
           className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <a
-            href="#packaging"
+            href="#order"
             onClick={(e) => {
               e.preventDefault();
-              document.querySelector('#packaging')?.scrollIntoView({ behavior: 'smooth' });
+              document.querySelector('#order')?.scrollIntoView({ behavior: 'smooth' });
             }}
             className="group relative px-8 py-4 bg-gradient-to-r from-orange-400 to-pink-500 text-white font-bold rounded-full shadow-lg shadow-orange-200/50 hover:shadow-xl hover:shadow-orange-300/50 transition-all duration-300 hover:scale-105"
           >
-            <span className="relative z-10">Eksplor Kemasan</span>
+            <span className="relative z-10">Pesan Sekarang</span>
             <div className="absolute inset-0 rounded-full bg-gradient-to-r from-orange-500 to-pink-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </a>
           <a
-            href="#process"
+            href="#variants"
             onClick={(e) => {
               e.preventDefault();
-              document.querySelector('#process')?.scrollIntoView({ behavior: 'smooth' });
+              document.querySelector('#variants')?.scrollIntoView({ behavior: 'smooth' });
             }}
             className="px-8 py-4 border-2 border-green-300 text-green-600 font-bold rounded-full hover:bg-green-50 transition-all duration-300 hover:scale-105 hover:border-green-400"
           >
-            Lihat Proses Desain
+            Lihat Menu
           </a>
         </motion.div>
       </div>
